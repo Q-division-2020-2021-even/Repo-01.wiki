@@ -41,7 +41,17 @@
 |5.|Safe to play.|Parents|UNIQUE|
 |6.|Low Cost|Parents|UNIQUE|
 |7.|Water resistant|Kids|UNIQUE|
-|8.|There should be an end line on the screen.|Parents|Unique|
+|8.|There should be an end line on the screen.|Parents|UNIQUE|
+
+### Combine Constraints for Kids and Parents
+|Sl No.|Objective|User|Common, Unique or Contradictory|
+|------|---------|----|-------------------------------|
+|1.|Size of the machine should be 1.5ft x 1ft x 1ft|Parents|Contradictory|
+|2.|Size of display screen should be 12in x 6in|Kids|Unique|
+|3.|The machine should be made up of cardboard and thermocol sheets.|Kids|Unique|
+|4.|Single Player Can Play|Parents|Unique|
+|5.|Power Rating of the battery must not exceed 12 V.|Parents|Unique|
+|6.|Whenever the dinosaur will cross the end the line the score will increase by a margin of 100.|Parents|Unique|
 
 
 
