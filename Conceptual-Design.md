@@ -16,3 +16,15 @@
 |Left moving background.|Up and Down Motion of dinosaur|Machine On/Off||
 |Barriers|Reset the screen.|Lights ON/Off||
 |||After hitting a barrier dinosaur will go down.||
+
+## Morphological Chart
+|Sub Functions|Means 1|Means 2|Means 3|
+|-------------|-------|-------|-------|
+|Illuminated Screen|LEDs behind the screen|Radium on the sheet|18V small bulb|
+|Left moving background.|DC Motor|DC Motor|Servo Motor|
+|Switching on and off of the machine|Button|Switch|Fuse|
+|Make the dinosaur to jump.|Button|Joystick|Switch|
+|Reset the screen.|DC Motor|DC Motor|Servo Motor|
+|Outer body casing|Cardboard|Fabric|Acrylic Sheet|
+|Sound|Buzzer|Buzzer|Speaker|
+|Lights |LEDs|18 V Bulb|Small Flame Tip Tala Led Light Bulb|
