@@ -44,7 +44,7 @@
 |8.|There should be an end line on the screen.|Parents|UNIQUE|
 
 ### Combine Constraints for Kids and Parents
-|Sl No.|Objective|User|Common, Unique or Contradictory|
+|Sl No.|Constraint|User|Common, Unique or Contradictory|
 |------|---------|----|-------------------------------|
 |1.|Size of the machine should be 1.5ft x 1ft x 1ft|Parents|Contradictory|
 |2.|Size of display screen should be 12in x 6in|Kids|Unique|
@@ -52,6 +52,17 @@
 |4.|Single Player Can Play|Parents|Unique|
 |5.|Power Rating of the battery must not exceed 12 V.|Parents|Unique|
 |6.|Whenever the dinosaur will cross the end the line the score will increase by a margin of 100.|Parents|Unique|
+
+### Combine Functions for Kids and Parents
+|Sl No.|Function|User|Common, Unique or Contradictory|
+|------|---------|----|-------------------------------|
+|1.|The game should be controlled with the help of a button.|Kids|Unique|
+|2.|Sound Effects are needed .|Parents|Unique|
+|3.|Motion of Dinosaur in up and down direction.|Kids|Unique|
+|4.|Screen will be used for Displaying Score|Parents|Unique|
+|5.|Usage of button to jump |Kids and Parents|Common|
+|6.|The background in the screen will constantly move in the left direction|Parents|Unique|
+|7.|Whenever the dinosaur hits a barrier it will go down.|Kids and Parents|Common|
 
 
 
