@@ -19,6 +19,17 @@
 |8.|How do you want to control the game?|The user will control the game by pressing the button and the dinosaur will jump|Function| 
 
 ### Identification of Objectives, Constraints and Functions w.r.t Parents
+|Sl No.|Question|Answer|Objective, Constraint or Function|
+|------|--------|------|---------------------------------|
+|1.|How many players can play the Game|Single Player|Constraint|
+|2.|What will be the power Source ?|Battery|Constraint|
+|3.|Size ( Dimension) of Machine ?|12 X 12 X 6  (Inches)|Constraint| 
+|4.|Safety Measures ?|Kids Safe|Objective| 
+|5.|How screen will be used|For Score|Function| 
+|6.|Weight of Complete Product ?|Less|Objective| 
+|7.|What will be the stability of the machine|High|Objective| 
+|8.|What will be the Cost of a complete Machine ?|low|Objective| 
+|9.|Is Buzzer(For Sound Effects) needed ?|yes|Function| 
 
 ### Combine Objectives for Kids and Parents
 |Sl No.|Objective|User|Common, Unique or Contradictory|
@@ -29,7 +40,10 @@
 |4.|The stability of the machine .|Parents|UNIQUE|
 |5.|Safe to play.|Parents|UNIQUE|
 |6.|Low Cost|Parents|UNIQUE|
-|7.|
+|7.|Water resistant|Kids|UNIQUE|
+|8.|There should be an end line on the screen.|Parents|Unique|
+
+
 
 
 
