@@ -8,3 +8,10 @@
 |4|Holding barriers|Detecting the barrier|
 |5|Holding the dinosaur|Moving background screen |
 |6|Holding the Support||
+
+## Function Tree
+|Diaplay|Controller|Indication|Casing|
+|-------|----------|----------|------|
+|Illumination of screen|
+|Left moving background|
+|Barriers|
