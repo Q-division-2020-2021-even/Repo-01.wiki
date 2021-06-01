@@ -1,0 +1,26 @@
+##  GOOGLE T REK GAME
+### Users
+
+|Sl No.|User|
+|------|----|
+|User 1|Kids|
+|User 2|Parents|
+
+### Identification of Objectives, Constraints and Functions w.r.t Kids
+|Sl no.|Question|Answer|Objective, Constraint or Funtion|
+|------|--------|------|--------------------------------|
+|1.|Should it be water resistant?|YES|O|
+|2.|What should be the size of the machine??|1.5ft x 1ft x 1ft |C|
+|3.|What should be the size of the display screen??|12in X 6 in|C|
+|4.|How do you want to control it??|With the help of a button.|F|
+|5.|What should be the weight of the machine??|The machine should be as light as possible.|O|
+|6.|What type of material should be used in making it?|It should be made up of thermocol sheet and cardboard.|C|
+|7.|Do you want the game to be portable or non portable?|The game should be portable.|O|
+|8.|How do you want to control the game?|The user will control the game by pressing the button and the dinosaur will jump|F| 
+
+
+
+
+
+
+
