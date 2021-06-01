@@ -64,6 +64,10 @@
 |6.|The background in the screen will constantly move in the left direction|Parents|Unique|
 |7.|Whenever the dinosaur hits a barrier it will go down.|Kids and Parents|Common|
 
+### Combined Problem definition for both users
+
+Design a lightweight portable Google T Rex game machine for parents and kids. The machine should be powered by a battery and it should be safe for kids to use. The machine should be water resistant and should cost low.
+
 
 
 
