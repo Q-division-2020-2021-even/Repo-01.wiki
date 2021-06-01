@@ -18,6 +18,21 @@
 |7.|Do you want the game to be portable or non portable?|The game should be portable.|Objective|
 |8.|How do you want to control the game?|The user will control the game by pressing the button and the dinosaur will jump|Function| 
 
+### Identification of Objectives, Constraints and Functions w.r.t Parents
+
+### Combine Objectives for Kids and Parents
+|Sl No.|Objective|User|Common, Unique or Contradictory|
+|------|---------|----|-------------------------------|
+|1.|The game machine should be powered by a battery.|Parents|UNIQUE|
+|2.|Light Weight|Kids and Parents|COMMON|
+|3.|The game should be portable.|Kids&Parents|Common|
+|4.|The stability of the machine .|Parents|UNIQUE|
+|5.|Safe to play.|Parents|UNIQUE|
+|6.|Low Cost|Parents|UNIQUE|
+|7.|
+
+
+
 
 
 
