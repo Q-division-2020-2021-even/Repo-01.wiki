@@ -40,4 +40,5 @@
 |Outer Body Casing|1|3|2|1|3|Yes|
 |Sounds|2|1|3|1|2|Yes|
 |Lights|2|3|1|1|3|Yes|
-|
+|After hitting a barrier dinosaur will go down|2|1|1|1|2|Yes|
+|Switching on and off of the machine|2|3|1|2|1|Yes|
