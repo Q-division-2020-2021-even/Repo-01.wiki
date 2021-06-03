@@ -28,3 +28,16 @@
 |Outer body casing|Cardboard|Fabric|Acrylic Sheet|
 |Sound|Buzzer|Buzzer|Speaker|
 |Lights |LEDs|18 V Bulb|Small Flame Tip Tala Led Light Bulb|
+
+## Means used in the concept
+|Subfunctions|Concept 1|Concept 2|concept 3|Concept 4|Concept 5|Uniqur not|
+|------------|---------|---------|---------|---------|---------|----------|
+|Illuminated Screen|1|2|3|1|3|Yes|
+|Left moving background.|3|1|2|1|3|Yes|
+|Batteris|2|1|3|2|1|Yes|
+|Make the dinosaur to jump|1|2|3|1|2|Yes|
+|Reset the Screen|3|1|2|1|3|Yes|
+|Outer Body Casing|1|3|2|1|3|Yes|
+|Sounds|2|1|3|1|2|Yes|
+|Lights|2|3|1|1|3|Yes|
+|
