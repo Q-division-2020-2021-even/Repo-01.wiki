@@ -32,13 +32,12 @@
 ## Means used in the concept
 |Subfunctions|Concept 1|Concept 2|concept 3|Concept 4|Concept 5|Uniqur not|
 |------------|---------|---------|---------|---------|---------|----------|
-|Illuminated Screen|1|2|3|1|3|Yes|
-|Left moving background.|3|1|2|1|3|Yes|
-|Batteris|2|1|3|2|1|Yes|
-|Make the dinosaur to jump|1|2|3|1|2|Yes|
-|Reset the Screen|3|1|2|1|3|Yes|
-|Outer Body Casing|1|3|2|1|3|Yes|
-|Sounds|2|1|3|1|2|Yes|
-|Lights|2|3|1|1|3|Yes|
-|After hitting a barrier dinosaur will go down|2|1|1|1|2|Yes|
-|Switching on and off of the machine|2|3|1|2|1|Yes|
+|Illuminated Screen|LEDs behind the screen|Radium on the sheet|18V small bulb|LEDs behind the screen|Radium on the sheet|Yes|
+|Left moving background.|Servo Motor|DC Motor|DC Motor|Servo Motor|DC Motor|Yes|
+|Batteris|Switch|Button|Fuse|Switch|Button|Yes|
+|Make the dinosaur to jump|Button|Joystick|Switch|Button|Button|Yes|
+|Reset the Screen|Servo Motor|DC Motor|DC Motor|Servo Motor|Servo Motor|Yes|
+|Outer Body Casing|CardBoard|Acrylic Sheet|Fabric|Cardboard|Fabric|Yes|
+|Sounds|Speaker|Buzzer|Buzzer|Speaker|Buzzer|Yes|
+|Lights|18V bulb|Small Flame Tip Tala Led Light Bulb|LEDs|18V bulb|Small Flame Tip Tala Led Light Bulb|Yes|
+|After hitting a barrier dinosaur will go down|Thread|RubberBand|Thread|RubberBand|Thread|Yes|
