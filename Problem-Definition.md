@@ -34,14 +34,14 @@
 ### Combine Objectives for Kids and Parents
 |Sl No.|Objective|User|Common, Unique or Contradictory|
 |------|---------|----|-------------------------------|
-|1.|The game machine should be powered by a battery.|Parents|UNIQUE|
-|2.|Light Weight|Kids and Parents|COMMON|
+|1.|The game machine should be powered by a battery.|Parents|Unique|
+|2.|Light Weight|Kids and Parents|Common|
 |3.|The game should be portable.|Kids&Parents|Common|
-|4.|The stability of the machine .|Parents|UNIQUE|
-|5.|Safe to play.|Parents|UNIQUE|
-|6.|Low Cost|Parents|UNIQUE|
-|7.|Water resistant|Kids|UNIQUE|
-|8.|There should be an end line on the screen.|Parents|UNIQUE|
+|4.|The stability of the machine .|Parents|Unique|
+|5.|Safe to play.|Parents|Unique|
+|6.|Low Cost|Parents|Unique|
+|7.|Water resistant|Kids|Unique|
+|8.|There should be an end line on the screen.|Parents|Unique|
 
 ### Combine Constraints for Kids and Parents
 |Sl No.|Constraint|User|Common, Unique or Contradictory|
