@@ -6,8 +6,8 @@
 |User 1|Kids|
 |User 2|Parents|
 
-### Identification of Objectives, Constraints and Functions w.r.t Kids
-|Sl no.|Question|Answer|Objective, Constraint or Funtion|
+### Identification of Objectives, Constraints and Functions with respect to Kids
+|Sl no.|Question|Answer|Objective, Constraint or Function|
 |------|--------|------|--------------------------------|
 |1.|Should it be water resistant?|YES|Objective|
 |2.|What should be the size of the machine??|1.5ft x 1ft x 1ft |Constraint|
