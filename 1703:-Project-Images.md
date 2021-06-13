@@ -1,2 +1,0 @@
-![](https://hackster.imgix.net/uploads/image/file/134692/FHYKVA5IDUR6EZZ.LARGE.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)
-![](https://hackster.imgix.net/uploads/cover_image/file/4665/IMG_20140427_114330.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
