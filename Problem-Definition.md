@@ -32,7 +32,7 @@
 |8.|What will be the Cost of a complete Machine ?|low|Objective| 
 |9.|Is Buzzer(For Sound Effects) needed ?|yes|Function| 
 |9.|What will happen when the dinosaur will hit the barrier|The dinosaur will go down whenever it will hit the barrier.|Function| 
-
+|10.|How the score will count??|The score will increase by a margin of 100 whenever the dinosaur will cross the end line.|Constraint|
 ### Combine Objectives for Kids and Parents
 |Sl No.|Objective|User|Common, Unique or Contradictory|
 |------|---------|----|-------------------------------|
