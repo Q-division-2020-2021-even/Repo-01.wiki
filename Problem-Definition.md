@@ -16,7 +16,7 @@
 |5.|What should be the weight of the machine??|The machine should be as light as possible.|Objective|
 |6.|What type of material should be used in making it?|It should be made up of thermocol sheet and cardboard.|Constraint|
 |7.|Do you want the game to be portable or non portable?|The game should be portable.|Objective|
-|8.|How do you want to control the game?|The user will control the game by pressing the button and the dinosaur will jump|Function|
+|8.|How do you want to control the game?|The user will control the game by pressing the button.|Function|
 |9.|What will happen when the dinosaur will hit the barrier|The dinosaur will go down whenever it will hit the barrier.|Function|
 |10.|How the dinosaur will move??|The dinosaur will move in up and down direction|Function| 
 
