@@ -24,7 +24,7 @@
 |------|--------|------|---------------------------------|
 |1.|How many players can play the Game|Single Player|Constraint|
 |2.|What will be the power Source ?|Battery|Constraint|
-|3.|Size ( Dimension) of Machine ?|12 X 12 X 6  (Inches)|Constraint| 
+|3.|Size ( Dimension) of Machine ?|1.5 ft x 1 ft x 1 ft|Constraint| 
 |4.|Safety Measures ?|Kids Safe|Objective| 
 |5.|How screen will be used|For Score|Function| 
 |6.|Weight of Complete Product ?|Less|Objective| 
