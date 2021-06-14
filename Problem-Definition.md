@@ -71,7 +71,7 @@
 
 ### Combined Problem definition for both users
 
-Design a lightweight portable Google T Rex game machine for parents and kids. The machine should be powered by a battery and it should be safe for kids to use. The machine should be water resistant and should cost low.
+Design a lightweight portable Google T Rex game machine for parents and kids. The machine should be powered by a battery and it should be safe for kids to use. The machine should be water resistant and should cost low. The machine should have sound effect and should be controlled with the help of a button. It should be designed in such a way only single player can play at a time and power rating of the battery must not exceed 12V.
 
 
 
