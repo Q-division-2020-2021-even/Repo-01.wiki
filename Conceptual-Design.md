@@ -20,14 +20,14 @@
 ## Morphological Chart
 |Sub Functions|Means 1|Means 2|Means 3|
 |-------------|-------|-------|-------|
-|Illuminated Screen|LEDs behind the screen|Radium on the sheet|18V small bulb|
+|Illuminated Screen|LEDs behind the screen|Radium on the sheet|6V small bulb|
 |Left moving background.|DC Motor|DC Motor|Servo Motor|
 |Switching on and off of the machine|Button|Switch|Fuse|
 |Make the dinosaur to jump.|Button|Joystick|Switch|
 |Reset the screen.|DC Motor|DC Motor|Servo Motor|
 |Outer body casing|Cardboard|Fabric|Acrylic Sheet|
 |Sound|Buzzer|Buzzer|Speaker|
-|Lights |LEDs|18 V Bulb|Small Flame Tip Tala Led Light Bulb|
+|Lights |LEDs|6 V Bulb|Small Flame Tip Tala Led Light Bulb|
 
 ## Means used in the concept
 |Subfunctions|Concept 1|Concept 2|concept 3|Concept 4|Concept 5|Uniqur not|
@@ -39,5 +39,5 @@
 |Reset the Screen|Servo Motor|DC Motor|DC Motor|Servo Motor|Servo Motor|Yes|
 |Outer Body Casing|CardBoard|Acrylic Sheet|Fabric|Cardboard|Fabric|Yes|
 |Sounds|Speaker|Buzzer|Buzzer|Speaker|Buzzer|Yes|
-|Lights|18V bulb|Small Flame Tip Tala Led Light Bulb|LEDs|18V bulb|Small Flame Tip Tala Led Light Bulb|Yes|
+|Lights|6V bulb|Small Flame Tip Tala Led Light Bulb|LEDs|18V bulb|Small Flame Tip Tala Led Light Bulb|Yes|
 |After hitting a barrier dinosaur will go down|Thread|RubberBand|Thread|RubberBand|Thread|Yes|
