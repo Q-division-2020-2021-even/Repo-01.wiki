@@ -35,6 +35,7 @@
 |9.|What will happen when the dinosaur will hit the barrier|The dinosaur will go down whenever it will hit the barrier.|Function| 
 |10.|How the score will count??|The score will increase by a margin of 100 whenever the dinosaur will cross the end line.|Constraint|
 |11.|What will be the power source for the machine|The machine will be powered by a battery|Constraint|
+|12.|How the score will be displayed|Screen will be used to display the score.|Function|
 ### Combine Objectives for Kids and Parents
 |Sl No.|Objective|User|Common, Unique or Contradictory|
 |------|---------|----|-------------------------------|
