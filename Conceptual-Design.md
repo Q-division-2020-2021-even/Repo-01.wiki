@@ -32,12 +32,12 @@
 ## Means used in the concept
 |Subfunctions|Concept 1|Concept 2|concept 3|Concept 4|Concept 5|Uniqur not|
 |------------|---------|---------|---------|---------|---------|----------|
-|Illuminated Screen|LEDs behind the screen|Radium on the sheet|18V small bulb|LEDs behind the screen|Radium on the sheet|Yes|
+|Illuminated Screen|LEDs behind the screen|Radium on the sheet|6V small bulb|LEDs behind the screen|Radium on the sheet|Yes|
 |Left moving background.|Servo Motor|DC Motor|DC Motor|Servo Motor|DC Motor|Yes|
 |Batteris|Switch|Button|Fuse|Switch|Button|Yes|
 |Make the dinosaur to jump|Button|Joystick|Switch|Button|Button|Yes|
 |Reset the Screen|Servo Motor|DC Motor|DC Motor|Servo Motor|Servo Motor|Yes|
 |Outer Body Casing|CardBoard|Acrylic Sheet|Fabric|Cardboard|Fabric|Yes|
 |Sounds|Speaker|Buzzer|Buzzer|Speaker|Buzzer|Yes|
-|Lights|6V bulb|Small Flame Tip Tala Led Light Bulb|LEDs|18V bulb|Small Flame Tip Tala Led Light Bulb|Yes|
+|Lights|6V bulb|Small Flame Tip Tala Led Light Bulb|LEDs|6V bulb|Small Flame Tip Tala Led Light Bulb|Yes|
 |After hitting a barrier dinosaur will go down|Thread|RubberBand|Thread|RubberBand|Thread|Yes|
