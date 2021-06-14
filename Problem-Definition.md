@@ -16,7 +16,8 @@
 |5.|What should be the weight of the machine??|The machine should be as light as possible.|Objective|
 |6.|What type of material should be used in making it?|It should be made up of thermocol sheet and cardboard.|Constraint|
 |7.|Do you want the game to be portable or non portable?|The game should be portable.|Objective|
-|8.|How do you want to control the game?|The user will control the game by pressing the button and the dinosaur will jump|Function| 
+|8.|How do you want to control the game?|The user will control the game by pressing the button and the dinosaur will jump|Function|
+|9.|What will happen when the dinosaur will hit the barrier|The dinosaur will go down whenever it will hit the barrier.|Function| 
 
 ### Identification of Objectives, Constraints and Functions w.r.t Parents
 |Sl No.|Question|Answer|Objective, Constraint or Function|
@@ -30,6 +31,7 @@
 |7.|What will be the stability of the machine|High|Objective| 
 |8.|What will be the Cost of a complete Machine ?|low|Objective| 
 |9.|Is Buzzer(For Sound Effects) needed ?|yes|Function| 
+|9.|What will happen when the dinosaur will hit the barrier|The dinosaur will go down whenever it will hit the barrier.|Function| 
 
 ### Combine Objectives for Kids and Parents
 |Sl No.|Objective|User|Common, Unique or Contradictory|
