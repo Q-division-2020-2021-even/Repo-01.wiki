@@ -62,7 +62,7 @@
 |4.|Screen will be used for Displaying Score|Parents|Unique|
 |5.|Usage of button to jump |Kids and Parents|Common|
 |6.|The background in the screen will constantly move in the left direction|Parents|Unique|
-|7.|Whenever the dinosaur hits a barrier it will go down.|Kids and Parents|Common|
+|7.|Whenever the dinosaur hits a barrier the dinosaur will go down.|Kids and Parents|Common|
 
 ### Combined Problem definition for both users
 
