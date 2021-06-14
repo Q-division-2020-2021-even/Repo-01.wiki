@@ -1,5 +1,5 @@
 ## Design 1
-![](https://mail.google.com/mail/u/1?ui=2&ik=b5420e2d47&attid=0.1&permmsgid=msg-f:1702509794873950708&th=17a087a35e15c1f4&view=att&disp=safe&realattid=f_kpw186uk0)
+![](<a href='https://www.linkpicture.com/view.php?img=LPic60c716882915a1930917127'><img src='https://www.linkpicture.com/q/1_646.jpg' type='image'></a>)
 
 ## Design 2
 
