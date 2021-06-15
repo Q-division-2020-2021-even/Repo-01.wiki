@@ -9,16 +9,17 @@
 ### Identification of Objectives, Constraints and Functions with respect to Kids
 |Sl no.|Question|Answer|Objective, Constraint or Function|
 |------|--------|------|--------------------------------|
-|1.|Should it be water resistant?|YES|Objective|
+|1.|What is the game about??|It is a fun playing Google T Rex Game Machine.|Function|
 |2.|What should be the size of the machine??|1.5ft x 1ft x 1ft |Constraint|
 |3.|What should be the size of the display screen??|12in X 6 in|Constraint|
 |4.|How do you want to control it??|With the help of a controller.|Function|
 |5.|What should be the weight of the machine??|The machine should be as light as possible.|Objective|
-|6.|What type of material should be used in making it?|It should be made up of thermocol sheet and cardboard.|Constraint|
-|7.|Do you want the game to be portable or non portable?|The game should be portable.|Objective|
-|8.|What will happen when the dinosaur will hit the barrier|The dinosaur will go down whenever it will hit the barrier.|Function|
-|9.|How the dinosaur will move??|The dinosaur will jump and bend.Function| 
-|10.|Will there be any light source in the machine??|Yes there will be lights behind the screen which will illuminate it.|Function|
+|6.|Should it be water resistant?|YES|Objective|
+|7.|What type of material should be used in making it?|It should be made up of thermocol sheet and cardboard.|Constraint|
+|8.|Do you want the game to be portable or non portable?|The game should be portable.|Objective|
+|9.|What will happen when the dinosaur will hit the barrier|The dinosaur will go down whenever it will hit the barrier.|Function|
+|10.|How the dinosaur will move??|The dinosaur will jump and bend.Function| 
+|11.|Will there be any light source in the machine??|Yes there will be lights behind the screen which will illuminate it.|Function|
 
 ### Identification of Objectives, Constraints and Functions w.r.t Parents
 |Sl No.|Question|Answer|Objective, Constraint or Function|
