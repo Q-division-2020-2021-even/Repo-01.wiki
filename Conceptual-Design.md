@@ -29,6 +29,7 @@
 |Reset the screen.|DC Motor|Servo Motor|DC Motor|Servo Motor|
 |Outer body casing|Cardboard|Fabric|Acrylic Sheet|Thermocol|
 |Sound effects|Buzzer|Speaker|Buzzer|Speaker|
+|After hitting a barrier dinosaur will go down|Thread|RubberBand|Thread|RubberBand|Thread|Yes|
 ## Means used in the concept
 |Subfunctions|Concept 1|Concept 2|concept 3|Concept 4|Concept 5|Uniqur not|
 |------------|---------|---------|---------|---------|---------|----------|
