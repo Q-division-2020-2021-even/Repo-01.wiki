@@ -31,7 +31,7 @@
 |Sound effects|Buzzer|Speaker|Buzzer|Speaker|
 |After hitting a barrier dinosaur will go down|Thread|RubberBand|Thread|RubberBand|Thread|Yes|
 ## Means used in the concept
-|Subfunctions|Concept 1|Concept 2|concept 3|Concept 4|Concept 5|Uniqur not|
+|Subfunctions|Concept 1|Concept 2|concept 3|Concept 4|Concept 5|Unique or not|
 |------------|---------|---------|---------|---------|---------|----------|
 |Illuminated Screen|LEDs behind the screen|Radium on the sheet|6V small bulb|LEDs behind the screen|Radium on the sheet|Yes|
 |Left moving background.|Servo Motor|DC Motor|DC Motor|Servo Motor|DC Motor|Yes|
