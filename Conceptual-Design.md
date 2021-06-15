@@ -2,7 +2,7 @@
 
 |Sl.No|Functions from User Perspective|Functions from Designer perspective|
 |-----|-------------------------------|-----------------------------------|
-|1|Controlled with the help of a button.|Dinosaur will jump up and down|
+|1|Controlled with the help of a controller.|Dinosaur will jump up and down|
 |2|Sound Effects are Needed|Background in screen will move in the left direction.|
 |3|LEDs for illuminating the screen.| After hitting the barrier dinosaur will go down.|
 |4|Holding barriers|Detecting the barrier|
