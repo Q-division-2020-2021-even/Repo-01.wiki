@@ -29,7 +29,7 @@
 |5.|Weight of Complete Product ?|Less|Objective| 
 |6.|What will be the stability of the machine|High|Objective| 
 |7.|What will be the Cost of a complete Machine ?|low|Objective| 
-|8.|Is Buzzer(For Sound Effects) needed ?|yes|Function| 
+|8.|Are sounf effects needed ?|yes|Function| 
 |9.|What will happen when the dinosaur will hit the barrier|The dinosaur will go down whenever it will hit the barrier.|Function| 
 |10.|How the score will be displayed|Screen will be used to display the score.|Function|
 ### Combine Objectives for Kids and Parents
@@ -53,7 +53,7 @@
 ### Combine Functions for Kids and Parents
 |Sl No.|Function|User|Common, Unique or Contradictory|
 |------|---------|----|-------------------------------|
-|1.|The game should be controlled with the help of a button.|Kids|Unique|
+|1.|The game should be controlled with the help of a controller.|Kids|Unique|
 |2.|Sound Effects are needed .|Parents|Unique|
 |3.|Motion of Dinosaur in up and down direction.|Kids|Unique|
 |4.|Screen will be used for Displaying Score|Parents|Unique|
