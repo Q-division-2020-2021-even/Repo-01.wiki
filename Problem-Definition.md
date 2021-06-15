@@ -29,7 +29,7 @@
 |5.|Weight of Complete Product ?|Less|Objective| 
 |6.|What will be the stability of the machine|High|Objective| 
 |7.|What will be the Cost of a complete Machine ?|low|Objective| 
-|8.|Are sounf effects needed ?|yes|Function| 
+|8.|Are sound effects needed ?|yes|Function| 
 |9.|What will happen when the dinosaur will hit the barrier|The dinosaur will go down whenever it will hit the barrier.|Function| 
 |10.|How the score will be displayed|Screen will be used to display the score.|Function|
 ### Combine Objectives for Kids and Parents
