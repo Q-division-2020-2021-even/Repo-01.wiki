@@ -29,7 +29,7 @@
 |3.|Safety Measures ?|Kids Safe|Objective| 
 |4.|How screen will be used|For Score|Function| 
 |5.|Weight of Complete Product ?|Less|Objective| 
-|6.|What will be the stability of the machine|High|Objective| 
+|6.|Will the machine can withstand it's own weight??|Yes|Objective| 
 |7.|What will be the Cost of a complete Machine ?|low|Objective| 
 |8.|Are sound effects needed ?|yes|Function| 
 |9.|What will happen when the dinosaur will hit the barrier|The dinosaur will go down whenever it will hit the barrier.|Function| 
@@ -59,13 +59,13 @@
 |2.|Sound Effects are needed .|Parents|Unique|
 |3.|The dinosaur will jump and bend.|Kids|Unique|
 |4.|Screen will be used for Displaying Score|Parents|Unique|
-|5.|Usage of controller to jump |Kids and Parents|Common|
-|7.|Whenever the dinosaur hits a barrier the dinosaur will go down.|Kids and Parents|Common|
+|5.|Usage of controller to move dinosaur |Kids and Parents|Common|
+|7.|Whenever the dinosaur hits a barrier it will go down.|Kids and Parents|Common|
 |8.|Illuminated screen|Kids|Unique|
 
 ### Combined Problem definition for both users
 
-Design a lightweight portable Google T Rex game machine for parents and kids. The machine should be powered by a battery and it should be safe for kids to use. The machine should be water resistant and should cost low. The machine should have sound effect and should be controlled with the help of a button. It should be designed in such a way only single player can play at a time and power rating of the battery must not exceed 12V.
+Design a lightweight portable Google T Rex game machine for parents and kids. The machine should be water resistant and low costing. It should be safe for kids to play with. The machine should have sound effect and a controller to control it. It should be designed in such a way only single player can play at a time and it can withstand it's own weight.
 
 
 
