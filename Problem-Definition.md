@@ -57,7 +57,7 @@
 |2.|Sound Effects are needed .|Parents|Unique|
 |3.|Motion of Dinosaur in up and down direction.|Kids|Unique|
 |4.|Screen will be used for Displaying Score|Parents|Unique|
-|5.|Usage of button to jump |Kids and Parents|Common|
+|5.|Usage of controller to jump |Kids and Parents|Common|
 |6.|The background in the screen will constantly move in the left direction|Parents|Unique|
 |7.|Whenever the dinosaur hits a barrier the dinosaur will go down.|Kids and Parents|Common|
 
