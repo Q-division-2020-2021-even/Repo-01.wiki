@@ -1,3 +1,6 @@
+# 3D Model
+## Screen part
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/ss2.jpg)
 # Circuit Diagram Subsystems
 ## Rollers Motion
 
