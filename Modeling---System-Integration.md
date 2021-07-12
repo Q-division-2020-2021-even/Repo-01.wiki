@@ -1,3 +1,6 @@
+# 3D Model
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/ss1.jpg)
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/ss3.jpg)
 # Flowchart
 ![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/IMG-20210712-WA0006.jpg)
 
