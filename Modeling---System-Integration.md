@@ -5,5 +5,6 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/final%20circuit.jpg)
 
 # Bill of materials
-![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/Screenshot%202021-07-11%20213533.jpg)
+![Bill of Materials](https://user-images.githubusercontent.com/83612253/125229740-02657300-e2f5-11eb-8349-b1352809abe4.jpg)
+
 
