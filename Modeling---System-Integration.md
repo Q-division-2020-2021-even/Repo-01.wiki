@@ -1,2 +1,5 @@
-Flowchart
-![](blob:https://web.whatsapp.com/2252dd38-1965-437b-a41c-3c8e00312940)
+# Flowchart
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/WhatsApp%20Image%202021-07-09%20at%2011.35.48%20AM.jpeg)
+
+# Circuit Diagram
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/final%20circuit.jpg)
