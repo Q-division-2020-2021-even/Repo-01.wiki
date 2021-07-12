@@ -8,4 +8,4 @@
 
 # Bill of materials
 
-[Bill of Materials.docx](https://github.com/Q-division-2020-2021-even/Repo-01/files/6798546/Bill.of.Materials.docx)
+![Bill of Materials](https://user-images.githubusercontent.com/83612253/125230332-355c3680-e2f6-11eb-8b50-8b1e61ee6b27.jpg)
