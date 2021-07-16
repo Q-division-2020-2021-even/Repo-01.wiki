@@ -26,4 +26,5 @@
 
 ## Dinosaur
 
-![Dinosaur](https://user-images.githubusercontent.com/83612253/125231381-4443e880-e2f8-11eb-8bf9-e8f919af6f3e.jpg)
+![Dinosaur (1)](https://user-images.githubusercontent.com/83612253/125900058-779be333-c7a8-4f91-b6b2-232a9be45bc5.jpg)
+
