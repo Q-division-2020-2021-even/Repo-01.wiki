@@ -8,4 +8,5 @@
 
 # Bill of materials
 
-![Bill of Materials](https://user-images.githubusercontent.com/83612253/125230332-355c3680-e2f6-11eb-8b50-8b1e61ee6b27.jpg)
+![Bill of Materials](https://user-images.githubusercontent.com/83612253/125899983-35abe78a-75c9-4dba-82fb-0b663f171f42.jpg)
+
