@@ -13,7 +13,7 @@
 # Flowchart Subsystem 
 ## Rollers Motion
 
-![Roller (1)](https://user-images.githubusercontent.com/83612253/125900373-30e2fae3-17aa-4e7c-850f-e6dac8ddb8b7.jpg)
+
 
 
 ## Dinosaur Movement
@@ -23,7 +23,7 @@
 # Bill Of Materials Subsystem
 ## Rollers
 
-![Roller](https://user-images.githubusercontent.com/83612253/125231399-4a39c980-e2f8-11eb-92ff-1d6eb7016915.jpg)
+![Roller (1)](https://user-images.githubusercontent.com/83612253/125900373-30e2fae3-17aa-4e7c-850f-e6dac8ddb8b7.jpg)
 
 ## Dinosaur
 
