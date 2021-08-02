@@ -37,3 +37,10 @@
 
 ## Bill of materials integration
 ![Bill of Materials](https://user-images.githubusercontent.com/83612253/125229740-02657300-e2f5-11eb-8349-b1352809abe4.jpg)
+
+# Motor Sizing Battery Sizing of the System
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/Adobe%20Scan%20Jul%2012%2C%202021_1.jpg)
+
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/Adobe%20Scan%20Jul%2012%2C%202021_2.jpg)
+
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/WhatsApp%20Image%202021-07-15%20at%2011.44.49%20PM.jpeg)
