@@ -1,3 +1,15 @@
+# Images of 3D model Subsystem and Integration 
+## 3D Model Subsystem
+### Screen part
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/fss1.jpg)
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/fss2%20(1).jpg)
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/fss3.jpg)
+
+## 3D Model Integration 
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/fiss1%20(2).jpg)
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/fiss2%20mmm.jpg)
+![](https://github.com/Q-division-2020-2021-even/Repo-01/blob/main/fiss3%20(3).jpg)
+
 # Ciruit Diagrams
 ## Circuit Diagram Subsystems
 ### Rollers Motion
